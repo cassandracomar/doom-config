@@ -1509,9 +1509,9 @@ the start of the line."
            (url . "https://coderag.up.drw/mcp"))
           ((name . "triagehub")
            (type . "http")
-           (headers . (((name . "Identity") (value . "mirror.ccomar"))
+           (headers . (((name . "Identity") (value . "production.ccomar"))
                        ((name . "Ti-Token") (value . (lambda () (auth-source-rbw-get "ti-token"))))))
-           (url . "https://triagehub.up-dev.drw/mcp"))))
+           (url . "https://triagehub.up.drw/mcp"))))
 
   (load! "agent/+agent-shell-mcp-oauth")
 
