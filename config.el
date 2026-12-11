@@ -709,7 +709,9 @@ Based on `so-long-detected-long-line-p'."
 (after! evil-snipe
   (setopt evil-snipe-scope 'visible)
   (setopt evil-snipe-repeat-scope 'whole-visible)
-  (setopt evil-snipe-spillover-scope 'whole-visible))
+  (setopt evil-snipe-spillover-scope 'whole-visible)
+  (setq minor-mode-map-alist
+        (assq-delete-all 'evil-snipe-mode minor-mode-map-alist)))
 
 (use-package! marginalia
   :init
