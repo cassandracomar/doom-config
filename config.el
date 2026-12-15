@@ -87,6 +87,8 @@
 (setq nobreak-char-display nil)
 (setq projectile-project-search-path `((,(format "%s/src" (getenv "HOME")) . 3)))
 (setq initial-major-mode 'fundamental-mode)
+(setq elisp-fontify-semantically t)
+(add-hook! 'emacs-lisp-mode-hook #'cursor-sensor-mode)
 
 ;; Here are some additional functions/macros that could help you configure Doom:
 ;;
@@ -1339,13 +1341,6 @@ text regions between template blocks."
   :mode "\\.nu\\'"
   :hook '((nu-ts-mode . lsp!)))
 (add-hook! nu-ts-mode (+format-with-lsp-mode -1))
-
-(use-package! semel
-  :defer t
-  :custom
-  (semel-add-help-echo nil)
-  :hook '((emacs-lisp-mode . semel-mode)
-          (emacs-lisp-mode . cursor-sensor-mode)))
 
 (use-package! rego-mode
   :defer t

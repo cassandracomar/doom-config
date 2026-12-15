@@ -77,7 +77,6 @@
 (package! ob-mermaid)
 (package! eglot-hover :recipe (:repo "https://codeberg.org/slotThe/eglot-hover") :pin "b9a3a0e160bf5b3ab13d6675f60816c5798dafa8")
 (package! elisp-benchmarks)
-(package! semel :recipe (:host github :repo "eshelyaron/semel") :pin "649cb73aa8bcc5fe06869fa09e83992639fcf07b")
 (package! notmuch-multi :recipe (:host github :repo "pivaldi/notmuch-multi") :pin "f9a51e3f66b4ebaf3fbd4d5327a22f184e119250")
 ;; (package! claude-code-ide :recipe (:host github :repo "manzaltu/claude-code-ide.el") :pin "e95fded6210121cb621257a38e74e19c7ec4e440")
 (package! shell-maker)
