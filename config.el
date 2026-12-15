@@ -87,7 +87,8 @@
 (setq nobreak-char-display nil)
 (setq projectile-project-search-path `((,(format "%s/src" (getenv "HOME")) . 3)))
 (setq initial-major-mode 'fundamental-mode)
-(setq elisp-fontify-semantically t)
+(setq elisp-fontify-semantically t
+      elisp-add-help-echo nil)
 (add-hook! 'emacs-lisp-mode-hook #'cursor-sensor-mode)
 
 ;; Here are some additional functions/macros that could help you configure Doom:
