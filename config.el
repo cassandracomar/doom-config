@@ -1445,7 +1445,7 @@ the start of the line."
          "ANTHROPIC_BASE_URL" "https://ai.drwcloud.com"
          "ENABLE_TOOL_SEARCH" "true")
         agent-shell-anthropic-claude-acp-command (list (executable-find "claude-agent-acp"))
-        agent-shell-anthropic-default-model-id "claude-opus-5-5[1m]"
+        agent-shell-anthropic-default-model-id "claude-opus-5-6[1m]"
         agent-shell-anthropic-default-session-mode-id "default"
         agent-shell-confirm-interrupt nil
         agent-shell-session-restore-verbosity 'full
